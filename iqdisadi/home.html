@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AzPulse | Azərbaycan İqtisadiyyatı və Maliyyə Portalı</title>
+    <link rel="stylesheet" href="./assets/css/home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="market-ticker">
+        <div class="container ticker-wrap">
+            <div class="ticker-item"><span>USD/AZN:</span> <strong>1.7000</strong> <small class="neutral">0.00%</small>
+            </div>
+            <div class="ticker-item"><span>EUR/AZN:</span> <strong>1.8420</strong> <small class="up">+0.35%</small>
+            </div>
+            <div class="ticker-item"><span>Azeri Light:</span> <strong>$78.40</strong> <small class="up">+1.12%</small>
+            </div>
+            <div class="ticker-item"><span>Qızıl (1 unsiya):</span> <strong>$2,650</strong> <small
+                    class="up">+0.45%</small></div>
+            <div class="ticker-item"><span>Uçot Dərəcəsi (AMB):</span> <strong>7.25%</strong></div>
+        </div>
+    </div>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <div class="logo-icon">AZ</div>
+                <span>AzPulse<small>.com</small></span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#gostericiler">Makro İcmal</a></li>
+                    <li><a href="#qrafikler">Analitika</a></li>
+                    <li><a href="#sektorlar">Sektorlar</a></li>
+                    <li><a href="#regionlar">Qarabağ & Zəngəzur</a></li>
+                    <li><a href="#kalkulyator" class="btn-nav">Valyuta Konvertoru</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-glow"></div>
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <div class="pill-badge">
+                    <span class="dot"></span> İqtisadi İnkişaf Strategiyası 2026–2030
+                </div>
+                <h1>Azərbaycan İqtisadiyyatının <span class="gradient-text">Rəqəmsal Nəbzi</span></h1>
+                <p>Makroiqtisadi göstəricilər, qeyri-neft sektorunun dinamikası, Orta Dəhliz tranzit potensialı və yaşıl
+                    enerji layihələri üzrə dərin analitika platforması.</p>
+                <div class="hero-actions">
+                    <a href="#qrafikler" class="btn-primary">İnteraktiv Qrafiklər →</a>
+                    <a href="#sektorlar" class="btn-glass">Sektorları Kəşf Et</a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="card-header">
+                    <span>ÜDM Strukturu (Qeyri-neft payı)</span>
+                    <span class="status-tag">Artım Trendi</span>
+                </div>
+                <div class="big-stat">67.8%</div>
+                <p class="stat-sub">Qeyri-neft sektorunun ÜDM-də xüsusi çəkisi rekord həddə çatıb.</p>
+                <div class="progress-group">
+                    <div class="progress-label"><span>Qeyri-neft sektoru</span><span>67.8%</span></div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 67.8%;"></div>
+                    </div>
+                </div>
+                <div class="progress-group">
+                    <div class="progress-label"><span>Neft-qaz sektoru</span><span>32.2%</span></div>
+                    <div class="progress-bar">
+                        <div class="progress-fill secondary" style="width: 32.2%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gostericiler" class="kpi-section">
+        <div class="container">
+            <div class="kpi-grid">
+                <div class="kpi-card">
+                    <div class="kpi-top">
+                        <span class="kpi-title">Ümumi Daxili Məhsul</span>
+                        <span class="kpi-badge up">+4.1%</span>
+                    </div>
+                    <div class="kpi-number">128.4 mlrd ₼</div>
+                    <div class="kpi-footer">İllik real iqtisadi artım tempi</div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-top">
+                        <span class="kpi-title">Valyuta Ehtiyatları</span>
+                        <span class="kpi-badge up">+6.4%</span>
+                    </div>
+                    <div class="kpi-number">$72.5 mlrd</div>
+                    <div class="kpi-footer">ARDNF və Mərkəzi Bank cəmi</div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-top">
+                        <span class="kpi-title">Qeyri-neft İxracı</span>
+                        <span class="kpi-badge up">+11.2%</span>
+                    </div>
+                    <div class="kpi-number">$3.6 mlrd</div>
+                    <div class="kpi-footer">Aqrar, kimya və sənaye məhsulları</div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-top">
+                        <span class="kpi-title">İllik İnflyasiya</span>
+                        <span class="kpi-badge neutral">Hədəf daxilində</span>
+                    </div>
+                    <div class="kpi-number">3.8%</div>
+                    <div class="kpi-footer">AMB hədəf dəhlizi (4% ± 2%)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="qrafikler" class="analytics-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Makroiqtisadi Dinamika və Alətlər</h2>
+                <p>Son illər üzrə iqtisadi artım göstəriciləri və sürətli valyuta hesablayıcısı</p>
+            </div>
+
+            <div class="analytics-grid">
+                <div class="chart-box">
+                    <h3>ÜDM Artım Dinamikası (mlrd AZN)</h3>
+                    <canvas id="gdpChart"></canvas>
+                </div>
+
+                <div id="kalkulyator" class="converter-box">
+                    <h3>Sürətli Valyuta Konvertoru</h3>
+                    <p>Mərkəzi Bankın rəsmi məzənnəsinə əsasən</p>
+
+                    <div class="input-group">
+                        <label for="amountInput">Məbləğ daxil edin</label>
+                        <input type="number" id="amountInput" value="100" min="0" oninput="convertCurrency()">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="currencySelect">Valyuta seçin</label>
+                        <select id="currencySelect" onchange="convertCurrency()">
+                            <option value="USD">ABŞ Dolları (USD → AZN)</option>
+                            <option value="EUR">Avro (EUR → AZN)</option>
+                            <option value="GBP">Funt Sterlinq (GBP → AZN)</option>
+                            <option value="TRY">Türkiyə Lirəsi (TRY → AZN)</option>
+                        </select>
+                    </div>
+
+                    <div class="result-box">
+                        <span>Nəticə:</span>
+                        <strong id="conversionResult">170.00 AZN</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sektorlar" class="sectors-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Strateji İnkişaf Sektorları</h2>
+                <p>İqtisadi şaxələndirmənin əsas hərəkətverici qüvvələri</p>
+            </div>
+
+            <div class="sectors-grid">
+                <div class="sector-card">
+                    <div class="icon-wrap blue">⚡</div>
+                    <h3>Yaşıl Enerji və İxrac</h3>
+                    <p>Xəzər dənizinin külək potensialı və Qara dəniz sualtı elektrik kabeli layihəsi ilə Avropaya yaşıl
+                        enerji ixracı.</p>
+                </div>
+                <div class="sector-card">
+                    <div class="icon-wrap green">🚢</div>
+                    <h3>Orta Dəhliz və Logistika</h3>
+                    <p>Bakı Limanı, Ələt Azad İqtisadi Zonası və Zəngəzur dəhlizi vasitəsilə Şərq-Qərb yükdaşımalarının
+                        mərkəzi.</p>
+                </div>
+                <div class="sector-card">
+                    <div class="icon-wrap purple">🚀</div>
+                    <h3>İKT və Rəqəmsal Ekosistem</h3>
+                    <p>Rezidentlər üçün 10 illik vergi azadolmaları, süni intellekt strategiyası və regional data
+                        mərkəzləri.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="regionlar" class="karabakh-banner">
+        <div class="container banner-content">
+            <div>
+                <span class="banner-tag">Böyük Qayıdış və Yenidənqurma</span>
+                <h2>Qarabağ və Şərqi Zəngəzur İqtisadi Rayonları</h2>
+                <p>Ağdam və Cəbrayıl ("Araz Vadisi İqtisadi Zonası") sənaye parkları, "Ağıllı kənd" layihələri və 100%
+                    yaşıl enerji zonası konsepsiyası ilə ölkə iqtisadiyyatına reinteqrasiya.</p>
+            </div>
+            <div class="banner-stats">
+                <div class="b-stat">
+                    <strong>15+ mlrd ₼</strong>
+                    <span>Bərpa və quruculuq investisiyası</span>
+                </div>
+                <div class="b-stat">
+                    <strong>2 Sənaye Parkı</strong>
+                    <span>Vergi və gömrük güzəştləri</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="#" class="logo footer-logo">
+                    <div class="logo-icon">AZ</div>
+                    <span>AzPulse<small>.com</small></span>
+                </a>
+                <p class="footer-desc">Azərbaycanın iqtisadi göstəriciləri, maliyyə bazarları və investisiya mühiti
+                    haqqında müasir analitik portal.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Bölmələr</h4>
+                <a href="#gostericiler">Makroiqtisadiyyat</a>
+                <a href="#qrafikler">Statistika və Qrafiklər</a>
+                <a href="#sektorlar">İqtisadi Sektorlar</a>
+            </div>
+            <div class="footer-col">
+                <h4>Rəsmi Qurumlar</h4>
+                <a href="#">İqtisadiyyat Nazirliyi</a>
+                <a href="#">Azərbaycan Mərkəzi Bankı</a>
+                <a href="#">Dövlət Statistika Komitəsi</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 AzPulse.com — Bütün hüquqlar qorunur.</p>
+        </div>
+    </footer>
+
+    <script>
+        const rates = {
+            USD: 1.7000,
+            EUR: 1.8420,
+            GBP: 2.1650,
+            TRY: 0.0495
+        };
+
+        function convertCurrency() {
+            const amount = parseFloat(document.getElementById('amountInput').value) || 0;
+            const currency = document.getElementById('currencySelect').value;
+            const result = (amount * rates[currency]).toFixed(2);
+            document.getElementById('conversionResult').innerText = `${result} AZN`;
+        }
+
+        const ctx = document.getElementById('gdpChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['2021', '2022', '2023', '2024', '2025', '2026 (Proqnoz)'],
+                datasets: [{
+                    label: 'ÜDM (mlrd AZN)',
+                    data: [92.9, 133.8, 123.0, 126.3, 128.4, 134.5],
+                    backgroundColor: 'rgba(2, 132, 199, 0.82)',
+                    borderColor: '#0284c7',
+                    borderWidth: 1,
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: { display: false }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: false,
+                        min: 70,
+                        grid: { color: 'rgba(15, 23, 42, 0.08)' },
+                        ticks: { color: '#475569' }
+                    },
+                    x: {
+                        grid: { display: false },
+                        ticks: { color: '#475569' }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>
